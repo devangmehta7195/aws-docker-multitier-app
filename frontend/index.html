@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-Tier Application</title>
+</head>
+<body>
+
+    <h1>Multi-Tier Docker Application</h1>
+
+    <h2>Successfully Deployed on AWS EC2</h2>
+
+    <button onclick="getMessage()">Get Backend Response</button>
+
+    <p id="output"></p>
+
+<script>
+
+async function getMessage() {
+
+    const response = await fetch("http://13.206.121.6:5000");
+
+    const data = await response.text();
+
+    document.getElementById("output").innerHTML = data;
+}
+
+</script>
+
+</body>
+</html>
